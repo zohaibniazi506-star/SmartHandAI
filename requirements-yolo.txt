@@ -1,0 +1,4 @@
+ultralytics==8.4.216
+scikit-learn==1.9.1
+opencv-python==5.0.0.93
+opencv-contrib-python==5.0.0.93

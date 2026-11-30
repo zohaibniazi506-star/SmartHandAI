@@ -1,0 +1,55 @@
+﻿# Python environments
+venv/
+.venv/
+.venv-yolo/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Private configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset files
+dataset/
+asl_hg_yolo_dataset/
+ASL-HG*.zip
+*.zip
+
+# Videos and webcam captures
+video_asl_pilot/
+webcam_asl_captures/
+*.mp4
+*.avi
+*.mov
+
+# Large HOG models not needed for the default YOLO app
+models/asl_alphabet_model.pkl
+models/gesture_model.pkl
+
+# Ignore training outputs except the final YOLO model
+runs/*
+!runs/classify/
+runs/classify/*
+!runs/classify/asl_hg_yolo11n_20261123_205616/
+runs/classify/asl_hg_yolo11n_20261123_205616/*
+!runs/classify/asl_hg_yolo11n_20261123_205616/weights/
+runs/classify/asl_hg_yolo11n_20261123_205616/weights/*
+!runs/classify/asl_hg_yolo11n_20261123_205616/weights/best.pt
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LMS packaging folder
+LMS_Submission/
+SmartHandAI_LMS.zip
+
+yolo11n-cls.pt
